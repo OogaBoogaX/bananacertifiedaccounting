@@ -1,14 +1,14 @@
 # Licensing decision brief
 
-**Status:** Proposed. License direction is **UNDECIDED**. The [current LICENSE](../LICENSE) remains unchanged; no repository has been relicensed by this brief.
+**Historical proposal · October 17, 2026.** The [Ooga Booga License](../LICENSE) remains in effect here. No migration has been approved. Check each project's license and the rights to its contributions before considering a change.
 
-**Sources checked:** October 17, 2026. Requirements below are the publishers' statements, not acceptance decisions for Team Ooga Booga.
+The comparison below reflects the terms and funder requirements reviewed in October. Recheck them for the project and date of any new proposal.
 
-## Recommendation
+## The October proposal
 
-**Proposed:** adopt **0BSD** as the binding license for original work the team has authority to license, after a rights review and contributor consultation. Preserve the Ooga Booga text separately as a clearly labeled, nonbinding plain-language summary; the standard text controls. Obtain informed open-source licensing advice before migration, including on existing contributions, third-party material, and relevant jurisdictions. This recommendation does **not** assert that the custom license is legally equivalent to 0BSD, the Unlicense, or another license.
+The brief explored using **0BSD** for original work the team had authority to license, with the Ooga Booga text retained as a nonbinding summary. That option would require a rights review, contributor consultation and legal advice about existing contributions, third-party material and relevant jurisdictions. The custom license and 0BSD should not be treated as equivalent.
 
-0BSD best balances our “No ask. No pay. No club.” intent with recognized license wording and no notice-retention condition. MIT-0 is a close alternative. Prefer Apache-2.0 instead if an express contributor patent grant matters more to the team than minimal conditions. Recognition should make future [accounting software](../software/README.md) easier to evaluate, but it does not guarantee a funder, adopter, or package registry will accept a project. GitHub's [licensing guide](https://opensource.guide/legal/) explains why custom terms can create downstream review work.
+The appeal of 0BSD was its minimal conditions. MIT-0 was another candidate, and Apache-2.0 offered an explicit contributor patent grant. GitHub's [licensing guide](https://opensource.guide/legal/) discusses the extra review that custom terms can require.
 
 ## What funders and hosts publish
 
@@ -28,7 +28,7 @@ All sources in this table were checked October 17, 2026. A recognized license ad
 | --- | --- | --- |
 | Keep the custom license | No migration; keeps the current voice and stated intent. | Leaves interpretation and recognized-license eligibility unresolved. Do not claim OSI approval or standard-license equivalence. |
 | Dual-license the same covered work under the custom text **OR** a standard license | Recipients can choose the standard grant while the original text remains a license. | Requires authority for both grants and precise scope/choice wording; adds maintenance and ambiguity with little benefit over a summary. A second file alone is not a complete dual-license declaration. |
-| Adopt a standard binding license; preserve Ooga Booga as a summary | Clear terms for new contributors, tooling, funders, and adopters while preserving personality. | Needs an explicit decision, rights audit, and careful treatment of older and third-party work. **Recommended.** |
+| Adopt a standard binding license; preserve Ooga Booga as a summary | Clear terms for new contributors, tooling, funders, and adopters while preserving personality. | Needs an explicit decision, rights audit, and careful treatment of older and third-party work. |
 
 ### Candidate licenses
 
@@ -36,7 +36,7 @@ Approval and descriptions below were checked against the linked official texts o
 
 | Candidate / SPDX identifier | OSI-approved? | Fit with our intent and main trade-off |
 | --- | --- | --- |
-| [Zero-Clause BSD / 0BSD](https://opensource.org/license/0bsd) | Yes | Permission without a fee or notice-retention condition; short warranty disclaimer. No express patent grant. Recommended simple copyright license. |
+| [Zero-Clause BSD / 0BSD](https://opensource.org/license/0bsd) | Yes | Permission without a fee or notice-retention condition; short warranty disclaimer. No express patent grant. |
 | [MIT No Attribution / MIT-0](https://opensource.org/license/mit-0) | Yes | Broad permissions including sublicensing and sale without MIT's notice-retention condition. No express patent grant. Close alternative to 0BSD. |
 | [The Unlicense / Unlicense](https://opensource.org/license/unlicense) | Yes | Closest to the stated wish to relinquish ownership, including heirs, through a public-domain dedication and broad reuse wording. Public-domain treatment across jurisdictions deserves informed advice. |
 | [MIT / MIT](https://opensource.org/license/mit) | Yes | Broad permissions, but copies or substantial portions must retain the copyright and permission notice. More obligation than the motto suggests. |

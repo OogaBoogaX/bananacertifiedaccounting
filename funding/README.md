@@ -1,42 +1,56 @@
-# Funding plan
+# Funding history and project accounting
 
-**Status:** Current priorities are bitcoin donation readiness and reducing AI costs. **SPI contact and application are deferred**, as recorded in the [decision log](../governance/decisions.md). Implementation steps remain **Proposed**, and funding routes remain **Potential**. No sponsor selected, agreement approved, application submitted, or funding committed in these records. The retained SPI inquiry is **Draft — not sent**.
+**December 30, 2026** · The October plan below records earlier assumptions about costs, bitcoin donations and custody. The review covers who receives payments and which project each payment supports. The [decision log](../governance/decisions.md) records what was approved. SPI contact and applications remain deferred.
 
-**Updated and official sources checked:** October 17, 2026. Fit and effort below are our assessments, not eligibility decisions by the programs.
+Before publishing payment instructions for a project, confirm the recipient, purpose, restrictions and who controls settlement. Keep the wording shown to supporters with the dated records for that route. Separate test activity from settled funds and reconcile each recipient's records privately. If ownership is unclear, flag the amount for review and leave it out of funds available to spend.
 
-## What we are trying to fund
+## Ooga Booga Land display decisions
 
-Cover documented expenses for public software, mainly AI development tools. [The budget](../finance/budget.md) is the single source for the planning estimate, its unknowns, and mixed-use allocation. Paid development would require a separate decision. The team reports that it builds in public and actively teaches people who want to contribute, so they can learn from the work and take part themselves. Public evidence of outcomes is recorded separately in the [project history](project-history.md).
+On November 29, 2026 (UTC), [Ooga Booga Land issue #492](https://github.com/OogaBoogaX/oogaboogaland/issues/492) recorded three decisions for the banana pile.
 
-Planned accounting software would be general-purpose software anyone could use; it is not an existing project or a request to provide private bookkeeping services to members. See the [software brief](../software/README.md).
+| Question | Decision |
+| --- | --- |
+| [What changes the balance?](https://github.com/OogaBoogaX/oogaboogaland/issues/492#issuecomment-7250381782) | Moving principal between designated wallets belonging to the same project leaves the total unchanged. External payments and actual fees reduce it. Count each fee once. |
+| [What does the pile show?](https://github.com/OogaBoogaX/oogaboogaland/issues/492#issuecomment-7250430859) | Value the remaining project sats at the current BTC/USD price. One banana represents one US dollar. Preserve each donor's original credit when the price changes or the project spends funds. |
+| [How does tracking begin?](https://github.com/OogaBoogaX/oogaboogaland/issues/492#issuecomment-7250482289) | Reconcile project-owned sats at a documented cutoff. Exclude personal funds and counterparties' channel balances. Count transfers in transit once. Record the opening balance without crediting old receipts again. |
+
+These decisions describe the intended display. They do not establish deployment, ownership of any wallet or a reconciled balance. Confirm the reporting scope before combining wallets. Keep separate recipients' funds distinct in the [monthly report](../templates/monthly-report.md).
+
+## October 17, 2026 funding plan
+
+The team considered covering documented costs of public software, mainly AI development tools. The [budget](../finance/budget.md) records the original estimate and mixed-use assumptions. Paid development would have required a separate decision. The [project history](project-history.md) records evidence of the team's teaching and development work.
+
+The comparisons below reflect the sources checked on October 17, 2026. Recheck fees, eligibility, payout arrangements and provider terms before relying on them. The [SPI inquiry](spi/initial-inquiry.md) was retained as an unsent draft.
+
+The [accounting software proposal](../software/README.md) described general-purpose open-source tools. It did not request funding for private bookkeeping services.
 
 ## Compare the routes
 
 “Tax-deductible?” below concerns **U.S. federal charitable-contribution deductions**. Other jurisdictions, business-expense deductions and recipient taxes are not assessed here. No qualifying charitable recipient is established for the team's direct support channel. A grant awards resources; a fiscal host administers money we still have to raise. Complimentary tool access may reduce future spending but does not supply treasury funds. [IRS charitable-contribution guidance](https://www.irs.gov/taxtopics/tc506), checked 2026-10-17.
 
-| Type | Tax-deductible? | Fee | Fit with us today | Main obstacle | Effort | Source and check date |
+| Type | Tax-deductible? | Fee | Fit in October | Main obstacle | Effort | Source and check date |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Claude for Open Source** — complimentary individual access | N/A; not a donor payment channel | Complimentary base subscription; overages may cost extra | Check individual eligibility | Qualifying contributions, OSI-license and individual requirements | Low | [Program](https://claude.com/contact-sales/claude-for-oss), [terms](https://www.anthropic.com/claude-for-oss-terms); 2026-10-17 |
 | **Codex for Open Source** — complimentary individual access; possible API credits | N/A; not a donor payment channel | Complimentary awarded benefit; scope varies | Worth a concise maintainer application after authorization | Maintainer role and ecosystem impact; discretionary selection | Low | [Program](https://developers.openai.com/community/codex-for-oss), [terms](https://learn.chatgpt.com/docs/codex-for-oss-terms); 2026-10-17 |
 | **GitHub Copilot Pro** — complimentary individual access | N/A; not a donor payment channel | Free for qualifying maintainers | Check each maintainer's eligibility | GitHub determines project popularity; monthly reevaluation | Very low | [Maintainer access](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers); 2026-10-17 |
 | **GitHub Sponsors** — direct organization support | Generally no; no charitable status established here | No GitHub fee on personal-account sponsorships; up to 6% on organization-account sponsorships; host fees additional if used | Optional fiat support alongside the planned bitcoin route | Supported operating region, verified payout/tax setup, authorized recipient | Medium setup; low ongoing | [Eligibility/regions](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors), [fees/taxes](https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/about-sponsorships-fees-and-taxes); 2026-10-17 |
-| **Own Lightning stack** — direct support | No charitable deduction represented | Node, liquidity, routing and operating costs not itemized | Team reports node launched; donations planned | Custody, receiving configuration and receipt reconciliation unresolved | Medium/high ongoing | [Team update and source findings](#existing-donation-features); 2026-10-17 |
+| **Own Lightning stack** — direct support | No charitable deduction represented | Node, liquidity, routing and operating costs not itemized | Team reported a node launch and planned donations | Custody, receiving configuration and receipt reconciliation unresolved | Medium/high ongoing | [Team update and source findings](#existing-donation-features); 2026-10-17 |
 | **OpenSats General Grant** — grant | N/A to a grant award; not a B.C.A. donation channel | No application fee stated on reviewed page; award terms to confirm | Best grant prospect for a specific Bitcoin deliverable | Proper open-source license, public benefit and impact evidence | Medium | [General Grant and criteria](https://opensats.org/apply); 2026-10-17 |
 | **HRF Bitcoin Development Fund** — grant | N/A to a grant award | No application fee stated on reviewed page; award terms to confirm | Conditional prospect for a real financial-freedom use case | Benefit to people under repression; license terms unspecified in reviewed page | Medium | [BDF program](https://hrf.org/program/financial-freedom/bitcoin-development-fund/); 2026-10-17 |
 | **Open Source Collective (OSC)** — fiscal host | No charitable deduction; U.S. 501(c)(6) | 10% of incoming funds plus processor fees; no setup or recurring fee | First host to evaluate if direct payout/admin becomes a barrier | Recognized licensing, active project, authorized representatives | Medium | [Apply](https://opencollective.com/opensource/apply/intro), [criteria](https://docs.oscollective.org/interested-in-joining-osc/acceptance-criteria), [fees](https://docs.oscollective.org/welcome-and-introduction-to-osc/fees), [tax status](https://docs.oscollective.org/about-osc/official-info-and-docs); 2026-10-17 |
 | **SPI** — fiscal sponsor | Typically yes for eligible U.S. donations accepted by SPI; not confirmed for us | 5% of donations plus attributable transaction/payment fees | Deferred; revisit only for a concrete sponsorship need | Established community, releases/significance, license and recurring AI-cost review | No current work; later inquiry/application effort | [HOWTO](https://www.spi-inc.org/projects/associated-project-howto/), [services](https://www.spi-inc.org/projects/services/); 2026-10-17 |
 | **Software Freedom Conservancy** — fiscal sponsor | Conditional on an accepted charitable arrangement; none here | 10% of processed revenue for new members | Defer | Generally excludes projects under a year old; OSI-approved and DFSG-free license required | High | [Application criteria and fee](https://sfconservancy.org/projects/apply/); 2026-10-17 |
 
-## Current priorities and Proposed next steps
+## Priorities recorded October 17, 2026
 
-The October 17 decision sets two immediate priorities. The work below is **Proposed**; it does not appoint custodians, adopt the expense policy, approve spending, or authorize external account changes or messages.
+The team chose two priorities that day. The steps below were proposals. The decision did not appoint custodians, adopt the expense policy, approve spending or authorize account changes or outreach.
 
-1. **Prepare bitcoin donations and the bitcoin treasury.** Privately establish legal ownership, authorized custody and recovery arrangements for the launched node and receiving funds. Reconcile any historical test receipts, fees and channel capital before establishing an opening balance. Prepare donation wording that identifies the public project purpose and makes no U.S. charitable-deduction claim. Define settlement records, aggregate reporting, and how approved fiat expenses would be paid while the treasury is held in bitcoin. Use the [treasury policy proposal](../governance/expense-policy.md#proposed-bitcoin-and-lightning-receipts-and-treasury-rules) and [existing donation findings](#existing-donation-features). Publication of donation instructions remains a separate authorized step.
+1. **Prepare for bitcoin donations.** The proposal assumed a bitcoin treasury. It called for confirming who would own and control funds, documenting recovery arrangements and reconciling test activity, fees and channel capital before setting an opening balance. See the [treasury policy proposal](../governance/expense-policy.md#proposed-bitcoin-and-lightning-receipts-and-treasury-rules) and [October donation findings](#existing-donation-features). Publishing instructions requires a separate decision.
 2. **Reduce the AI bill.** Fill in the [private worksheet](../templates/ai-cost-worksheet.md) from recent invoices and usage exports, recording project shares and whether API usage and compute are included. Identify duplicate or unused plans, optional capacity, renewal dates, and candidate reductions for the account owners to approve. Check actual provider caps and alerts. Assess individual eligibility for the tool benefits below using the [project history](project-history.md), including the [licensing constraints](../governance/licensing.md). Prepare applications only where the benefit fits documented project use; submission still needs authorization. Publish a category summary in the [budget](../finance/budget.md), counting only confirmed, usable benefits as reductions to estimated future outlays.
 
-**Later options:** retain GitHub Sponsors, scoped grants and fiscal hosting as research for a concrete need. A grant proposal should follow a defined public deliverable and attributable costs. A fiat support channel needs an authorized payout recipient and an explicit relationship to the bitcoin treasury. A host should solve an identified donor, grant or administration requirement. None is a current application task; SPI has the specific [revisit conditions below](#spi-inquiry-decision-brief).
+**Later options considered** included GitHub Sponsors, scoped grants and fiscal hosting. A grant would need a defined public deliverable and attributable costs. A fiat channel would need an authorized recipient and clear accounting for each project. See the [conditions for revisiting SPI](#spi-inquiry-decision-brief).
 
-Record later approvals, awards and agreements in the [decision log](../governance/decisions.md). Independent incorporation is not recommended merely to begin exploring support.
+Record later approvals, awards and agreements in the [decision log](../governance/decisions.md).
 
 ## Individual benefits and how to record them
 
@@ -64,7 +78,7 @@ GitHub supports payout through an **existing** fiscal host, including OSC and SP
 
 OpenSats requires a proper open-source license and openly licensed educational materials, with Bitcoin benefit and transparent work. Its General Grant is available worldwide. [RED reimbursement](https://opensats.org/apply/red) is narrowly for actual Bitcoin security red-teaming, not routine AI development or a general project budget. HRF accepts proposals year-round for Bitcoin/freedom-technology work serving people under repression; its reviewed page does not specify an approved-license list, and its linked form did not expose readable terms in this review. Confirm license terms before relying on eligibility. [OpenSats](https://opensats.org/apply) and [HRF](https://hrf.org/program/financial-freedom/bitcoin-development-fund/), checked 2026-10-17.
 
-[Brink](https://brink.dev/programs) is another verified Bitcoin grantmaker, but its grants target established developers working full-time with a security-first contribution record and public deliverables. Its program page does not name a license list. This is a poor match for the current expense-only request; revisit only if the scope changes and confirm license terms then. Checked 2026-10-17.
+[Brink](https://brink.dev/programs) is another verified Bitcoin grantmaker, but its grants target established developers working full-time with a security-first contribution record and public deliverables. Its program page does not name a license list. That focus was a poor fit for the October expense proposal. Recheck the scope and license terms before applying. Checked 2026-10-17.
 
 OSC evaluates activity, impact, maintainer authority and licensing against recognized open-source standards. It requires an organization repository and encourages shared administration; no minimum project age is stated in its [criteria](https://docs.oscollective.org/interested-in-joining-osc/acceptance-criteria). Its [expense rules](https://docs.oscollective.org/for-hosted-member-projects/spending-money-and-getting-paid/expense-policies-and-limitations) include project software subscriptions, but exclude pre-hosting costs and require itemization/admin approval. Mixed-use AI arrangements still need host confirmation. Checked 2026-10-17.
 
@@ -72,15 +86,13 @@ OSC evaluates activity, impact, maintainer authority and licensing against recog
 
 ## SPI inquiry decision brief
 
-**Decision, October 17, 2026: defer both the informal inquiry and any formal SPI application.** Focus current work on bitcoin donation readiness and reducing AI costs. See the [decision log](../governance/decisions.md). This replaces the earlier recommendation to send an inquiry now.
-
-The team has not identified an immediate need that SPI must resolve. Keep the [draft](spi/initial-inquiry.md) as **Draft — not sent**, with no scheduled follow-up. SPI remains a Potential later option. The [fit check](spi/fit-check.md) retains the research; licensing, AI expense eligibility and bitcoin custody compatibility remain unresolved.
+On October 17, 2026, the team [deferred the informal inquiry and any formal application](../governance/decisions.md). It identified no immediate need for SPI. The [draft](spi/initial-inquiry.md) remains unsent with no scheduled follow-up. The [fit check](spi/fit-check.md) records the open questions on licensing, AI expense eligibility and bitcoin custody.
 
 **Proposed revisit conditions:** a prospective donor needs a charitable giving route, a grant requires a fiscal host, or receipt/payment administration becomes burdensome enough that hosting would solve a real problem. If one arises, reassess SPI's fit, refresh the facts and draft, and obtain explicit authorization before contacting it. A trigger is a reason to reconsider, not automatic permission to send.
 
 ## Existing donation features
 
-**Team update, October 17, 2026:** a Lightning node has launched; the team plans to accept bitcoin donations from individual supporters and interested parties, and intends to hold its treasury in bitcoin. These are team-supplied operational facts and intentions, not evidence of a received gift, reconciled balance, approved custody policy or verified public donation endpoint.
+On October 17, 2026, the team reported that a Lightning node had launched. It planned to accept bitcoin donations and hold a treasury in bitcoin. That report left the payment endpoint, actual receipts, custody and balance unverified.
 
 Read-only source review, checked 2026-10-17, found a technical Lightning donation path in [Banana Pay Server's architecture](https://github.com/OogaBoogaX/bananapayserver/blob/965bfc0b966642ff261cffc5b4e8a15ac15fe830/docs/architecture.md): a relay creates/views invoices for the operator-configured BTCPay donations store, whose Lightning payments settle to its connected LND node. The Worker/D1 event feed publishes payment events; it is not the wallet or an accounting ledger.
 

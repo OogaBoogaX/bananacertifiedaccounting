@@ -4,7 +4,7 @@
 
 ## How to use this template
 
-1. Copy this file to `reports/YYYY-MM.md` and identify the reporting scope below before filling it in. Keep the supporting transaction ledger and original records private.
+1. Copy this file to `reports/YYYY-MM.md`. Repeat the financial sections for each project and recipient. Keep the supporting ledger and original records private.
 2. Use reconciled records. **Unknown is not zero.** State any missing records or unresolved differences.
 3. In a month with no activity, say there were no receipts or payments and still report opening and closing holdings. Say no funds were held only if the records establish that separately.
 4. Have someone other than the preparer check the report. “Internally reviewed” means that check, not an independent accountant's review or audit.
@@ -20,7 +20,15 @@ This is a voluntary management report of treasury movements, costs and project w
 
 **Reporting period and cutoff timezone:** YYYY-MM-01 to YYYY-MM-DD; —
 
-**Reporting scope:** whose funds and transactions are included; separate team, personal and host-held funds. Identify legal holders by an appropriate public description or private reference, without publishing account details. If ownership is unresolved, state that limitation.
+**Project and period covered:** — [name the project and any difference from the report period]
+
+**Recipient and reporting scope:** — [identify the receiving party by an appropriate public description or private reference, and state whose funds are covered]
+
+**Restrictions and unresolved ownership:** — [record the purpose stated at receipt, any limits on use and amounts held for others. Keep unresolved amounts out of available funds.]
+
+**Payment network and test activity:** — [exclude simulated and test-network activity from financial totals. Reconcile real funds used for tests separately from supporter receipts.]
+
+**Shared costs:** — Describe the [allocation method](../finance/budget.md#shared-and-mixed-use-costs) and this project's share, or mark it unknown.
 
 **Assets and custody locations included:** — [use public reference IDs, not wallet or account identifiers]
 
@@ -28,13 +36,13 @@ This is a voluntary management report of treasury movements, costs and project w
 
 **Reporting currency for valuations, price source and timestamps:** —
 
-**Sources / reconciliation date:** —
+**Reconciliation status, date and evidence references:** — [reconciled / partial / unresolved by asset and recipient. Describe gaps below.]
 
 **Prepared by / internally checked by:** public handles or roles
 
 ## Summary
 
-- **Reconciled closing holdings:** — [quantities and units by asset; valuation separately]
+- **Closing holdings and reconciliation status:** — [quantities and units by asset, with unresolved amounts shown separately]
 - **External receipts / payments this month:** — [by asset; exclude internal transfers and show exchanges separately]
 - **Unpaid obligations:** — [amounts and currencies; identify disputed or uncertain claims]
 - **Estimated amount available for new spending:** — [supported by the availability calculation below, or Unknown]
@@ -129,7 +137,7 @@ Keep incurred obligations, unapproved claims and possible renewals distinct. App
 
 **Incoming support pledged but not received:** — [amount, conditions and evidence if known; no donor identities]. Keep this separate from outgoing obligations and do not include it in funds available to spend.
 
-## Costs paid personally by volunteers (memo)
+## Costs paid personally by contributors (memo)
 
 List supported project-related costs paid personally and not reimbursed, separating voluntary contributions from reimbursement claims and unresolved arrangements. Personal payment does not automatically establish a team reimbursement obligation, and missing internal approval does not prove no obligation exists. Check agreements and supporting records. Avoid counting the same cost twice if it later appears as a team reimbursement.
 
@@ -157,7 +165,9 @@ List the usable award period, expiry and supported spending displaced under the 
 
 ## Before publishing (delete from the published copy)
 
-- [ ] Reporting owner, period, cutoff and scope are clear; personal and host-held funds are not silently combined.
+- [ ] Project, recipient, reporting owner, period and cutoff are clear. Separate personal funds, project funds and funds held by a host.
+- [ ] Restrictions, unresolved ownership and shared-cost allocations are disclosed. Each shared cost is counted once across projects.
+- [ ] Simulated and test-network transactions are excluded. Real test payments are accounted for separately from donations.
 - [ ] Each asset's calculated closing balance agrees to custody evidence, or the difference is disclosed; no balancing entries hide gaps.
 - [ ] Transfers, exchanges, fees, donations and payments are counted once; prior-period balances and corrections are traceable.
 - [ ] Valuations are separate from asset quantities and receipts; spendable amounts account for restrictions, obligations and access limits without duplicate deductions.
