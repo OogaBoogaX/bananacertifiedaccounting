@@ -33,9 +33,12 @@ Examples of what belongs here: sending the SPI inquiry, a sponsor's response, ad
 
 ## Decisions
 
-The instructions below set priorities and authorize publication of this repository's documentation. They do not adopt the Proposed decision process or expense policy, choose a license or custodian, approve spending, or authorize the SPI inquiry, applications, messages or changes to other repositories.
+Each entry is limited to the action and date recorded. The October publication decision covered that update only. No entry here adopts the proposed decision process or expense policy, selects a new license or custodian, approves spending or authorizes sponsor outreach.
 
 | Date | Decision | Decided by | Evidence | Affects |
 | --- | --- | --- | --- | --- |
 | 2026-10-17 | Defer the SPI inquiry and any application. Focus current next steps on bitcoin donations and reducing AI costs; retain SPI materials for a later concrete need. | Repository review requester, by explicit instruction | Review conversation, October 17, 2026: instruction to defer SPI and update the funding plan and inquiry draft | [Funding plan](../funding/README.md), [SPI draft](../funding/spi/initial-inquiry.md), [SPI fit check](../funding/spi/fit-check.md), [README](../README.md) |
 | 2026-10-17 | Authorize a local commit and push of the documentation changes in Banana Certified Accounting. Keep SPI deferred and do not send the inquiry. | Repository review requester, by explicit instruction | Review conversation, October 17, 2026: explicit authorization to commit and push the documentation | Documentation in this repository; [SPI draft](../funding/spi/initial-inquiry.md) remains Deferred and Not sent |
+| 2026-12-30 | Prepare a documentation update for review. Label October assumptions as historical and clarify how reports distinguish projects and recipients. | Repository review requester, by explicit instruction | December 30 documentation review request for a draft pull request | [Overview](../README.md), [funding history](../funding/README.md), [estimate](../finance/budget.md), [report template](../templates/monthly-report.md) and related proposals |
+
+The [November display decisions](../funding/README.md#ooga-booga-land-display-decisions) belong to Ooga Booga Land. This log links them for context. They do not assign funds to any project or establish that a balance has been reconciled.

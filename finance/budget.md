@@ -1,16 +1,14 @@
 # Project expense budget
 
-**Status:** planning estimate. **Not approved**, not a spending allowance, and not an accounting ledger.
-
-**Estimate supplied by the team:** October 17, 2026. It is not itemized from invoices.
+**Historical estimate · October 17, 2026.** The team supplied a rough range without itemized invoices. It did not allocate expenses to Ooga Booga Land or authorize spending. It sets no current fundraising target. Actual expenses need separate records.
 
 **Planning currency:** USD, to confirm before a formal application.
 
-This file is the authoritative source for budget figures in this repository. Other documents should link here rather than restate the details.
+For a new project budget, identify the project and period, [document shared costs](#shared-and-mixed-use-costs) and [check the figures against records](#supporting-the-estimate-with-records). Link to this file when citing the historical estimate so its assumptions stay visible.
 
-## Current estimate
+## October 17, 2026 estimate
 
-The team estimates project-related AI costs at **$2,500–$5,000 per month**. This is a rough planning range, not a forecast cap. The figure covers the team as a whole; it is not a per-contributor allowance.
+The team estimated project-related AI costs at **$2,500–$5,000 per month** across the whole team. The estimate provided no per-contributor allowance.
 
 | Planning view | Amount | Meaning |
 | --- | ---: | --- |
@@ -22,20 +20,20 @@ What the estimate does **not** include or establish:
 
 - No donation revenue, grant award, opening balance, or expense transaction is recorded here.
 - Sponsor fees, payment fees, hosting, domains, and other project costs are not included.
-- It is not yet known whether API usage and compute are inside the range or would come on top of it.
-- Costs volunteers currently pay personally do not automatically become debts of a future sponsor or organization.
+- The estimate did not specify whether it included API usage and compute.
+- Costs paid personally do not automatically become debts of a future sponsor or organization.
 
 Annualization arithmetic: $2,500 × 12 = $30,000 and $5,000 × 12 = $60,000. This expresses the scale of the estimate; it does not establish twelve months of committed costs.
 
 ## Allow for payment and conversion costs
 
-The current range excludes payment, conversion and node-operation costs. Itemize those separately before setting a fundraising target. Keep liquidity placed in channels distinct from operating costs: moving existing treasury bitcoin into a channel is not by itself an expense. Record associated fees separately and establish the ownership and availability of node funds under the [treasury proposal](../governance/expense-policy.md#proposed-bitcoin-and-lightning-receipts-and-treasury-rules).
+The October range excluded payment, conversion and node-operation costs. Itemize those separately before setting a fundraising target. Keep liquidity placed in channels distinct from operating costs: moving existing treasury bitcoin into a channel is not by itself an expense. Record associated fees separately and establish the ownership and availability of node funds under the [treasury proposal](../governance/expense-policy.md#proposed-bitcoin-and-lightning-receipts-and-treasury-rules).
 
 SPI is deferred. Any future host fee belongs in a separate scenario based on confirmed terms, not in the present operating estimate. For a single percentage fee charged on gross receipts, the planning formula is **gross receipts needed = net expense requirement ÷ (1 − fee rate)**, before other charges. Do not assume multiple fees have the same charging base or treat a bitcoin valuation as guaranteed fiat proceeds.
 
 ## Cost types
 
-| Category | Typical pattern | In the current estimate? | Notes |
+| Category | Typical pattern | In the October estimate? | Notes |
 | --- | --- | --- | --- |
 | AI subscriptions | Recurring, fixed per plan or seat | Yes | May be personal plans also used for project work |
 | AI API usage | Recurring, varies with usage | To confirm | A likely source of month-to-month variation |

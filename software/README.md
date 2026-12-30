@@ -1,10 +1,10 @@
-# Planned accounting software
+# Proposed accounting software
 
-**Status:** Proposed brief, October 17, 2026. No B.C.A. application, prototype, or release exists. No implementation or scaffold is authorized by this review.
+**October 17, 2026 proposal.** This brief describes a possible open-source accounting application. This repository contains plans and templates. No implementation or release has been approved here.
 
-**Proposed purpose:** general-purpose open-source tools that help anyone keep private books and publish deliberate, useful summaries. The team could be the first user. This is public software work, not a funded bookkeeping service reserved for members. Do not list it as an existing project in the SPI inquiry or grant applications. The [funding plan](../funding/README.md) should fund demonstrable public work; a future software request needs its own scope and evidence.
+The proposed tools would help anyone keep private books and publish selected summaries. The team could use them too. A request for funding would need its own scope and supporting evidence.
 
-**Team-supplied context, October 17, 2026:** the team teaches by building in public, reports that a Lightning node has launched, plans Bitcoin donations, and intends to hold its treasury in bitcoin. These statements supply a use case, not reconciled balances, a live donation-channel confirmation, or evidence that this accounting software exists. **Proposed:** support Bitcoin-denominated treasury records alongside fiat expense valuation, with public synthetic teaching examples. Keep channel principal, routing fees, donations, and custody transfers distinct.
+The [October funding plan](../funding/README.md#october-17-2026-funding-plan) inspired a use case for tracking bitcoin alongside expenses valued in other currencies. Examples would use synthetic data and distinguish channel principal, routing fees, donations and custody transfers. The design assumes no particular owner or balance.
 
 ## Where it should live
 

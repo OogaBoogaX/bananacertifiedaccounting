@@ -2,47 +2,49 @@
 
 Count bananas. Keep receipts. Build in public.
 
-“Banana Certified” is the project name, not a claim of professional accounting certification. These documents contain plans and a proposed management-reporting format; they are not audited financial statements.
+Team Ooga Booga uses Banana Certified Accounting (B.C.A.) to document project costs, funding proposals and plans for public financial reports.
 
-This is Team Ooga Booga's home for funding plans, project budgets, proposed expense rules, and public financial updates. General-purpose open-source accounting software that anyone can use, including the team, is **planned**. No accounting application exists here yet; see the [Proposed software brief](software/README.md).
+“Banana Certified” is our project name. We claim no professional accounting certification. These documents do not constitute audited financial statements.
 
-We are a worldwide group of volunteer developers. We build in public so people can follow the work, get interested, and learn how to contribute. We actively teach people who want to get involved and help them take part themselves. This is the team's description of its work, supplied October 17, 2026; linked public evidence is collected in the [project history](funding/project-history.md).
+## Accounting review · December 30, 2026
 
-Our immediate funding goal is to cover project expenses, mainly AI development tools. Paid development may be considered later if donations or grants support it.
+We're reviewing how to track funds and expenses separately for Ooga Booga Land and other community projects. Each financial update should name the project, identify who received the funds, cover a specific period and explain what has been reconciled.
 
-## Current status
+**Before paying**, check who will receive the payment and what it will support. If either is unclear, please wait. This repository provides no payment instructions or assurance of tax deductibility.
 
-As of October 17, 2026:
-
-| Question | Answer |
-| --- | --- |
-| Committed funding? | **None recorded.** |
-| Fiscal sponsor? | **None.** SPI contact and application are **deferred**; the retained inquiry is **Draft — not sent**. |
-| Tax-deductible giving? | **None confirmed.** |
-| Bitcoin donations and treasury? | The team reports a **launched Lightning node**, plans to accept bitcoin donations, and intends to hold its treasury in bitcoin. No received amount or reconciled balance is established here. See the [funding plan](funding/README.md#existing-donation-features). |
-| Budget? | An unitemized **Estimate**, not approved or actual spending. Figures live in the [budget](finance/budget.md). |
-| Funding strategy? | **Current priorities:** prepare bitcoin donations and reduce AI costs. Implementation steps remain **Proposed**; grants and hosts are later options. No applications authorized. |
-| Expense policy? | **Proposed**, not adopted. |
-| Financial reports? | **None published yet.** B.C.A. has no reconciled balance. Earlier test-donation references in public documentation need private reconciliation; see [existing donation features](funding/README.md#existing-donation-features). |
-| Accounting software? | **Planned / Proposed.** No application code or release. |
-| Recorded decisions? | **Defer SPI; prioritize bitcoin donations and AI cost reduction.** See the [decision log](governance/decisions.md). Policies and budget remain unapproved. |
+The [October funding plan](funding/README.md#priorities-recorded-october-17-2026) and [budget estimate](finance/budget.md) are historical. The [November banana pile decisions](funding/README.md#ooga-booga-land-display-decisions) explain how the game should count funds. Neither the display nor the payment feed establishes a reconciled balance here.
 
 ## Start here
 
-| Document | Purpose | Status |
-| --- | --- | --- |
-| [Funding plan](funding/README.md) | Funding comparison and current priorities | Priorities decided; implementation Proposed; routes Potential |
-| [SPI inquiry](funding/spi/initial-inquiry.md) | Retained email draft for possible future use | Deferred; Draft, not sent |
-| [SPI fit check](funding/spi/fit-check.md) | What SPI publishes, how we measure up, open questions, sources | Retained research; outreach deferred |
-| [Project history](funding/project-history.md) | Dated public evidence for applications and contributor checks | Research snapshot |
-| [Licensing brief](governance/licensing.md) | Options, funder requirements, and contribution rights | Proposed; no license decision |
-| [Project budget](finance/budget.md) | The estimate, cost types, shared-cost rules, and how to itemize | Planning estimate |
-| [Expense policy](governance/expense-policy.md) | Approval, reimbursement, records, conflicts, exceptions | Proposed |
-| [Decision log](governance/decisions.md) | Proposed decision process and recorded decisions | Process Proposed; SPI deferral and current priorities recorded |
-| [AI cost worksheet](templates/ai-cost-worksheet.md) | Blank private worksheet; publish only category summaries | Template |
-| [Monthly report template](templates/monthly-report.md) | Public monthly update on funds, spending, and outcomes | Template |
-| [Organization profile](organization/profile-README.md) | Public GitHub profile source and its publishing steps | Working source |
-| [Software brief](software/README.md) | Reuse, structure, privacy, and scope before implementation | Proposed; no software built |
+| Document | What it covers |
+| --- | --- |
+| [Decision log](governance/decisions.md) | Dated decisions, their scope and supporting evidence |
+| [Monthly report template](templates/monthly-report.md) | Reconcile funds by project and recipient, then publish a summary |
+| [Expense policy](governance/expense-policy.md) | Proposed rules for approval, reimbursement, custody and conflicts |
+| [AI cost worksheet](templates/ai-cost-worksheet.md) | Blank worksheet for private use. Publish only category summaries. |
+
+## Research and earlier proposals
+
+| Document | What to check before use |
+| --- | --- |
+| [Funding options](funding/README.md) and [budget](finance/budget.md) | Recheck the October assumptions, fees, recipient and project costs. |
+| [SPI fit check](funding/spi/fit-check.md) and [inquiry draft](funding/spi/initial-inquiry.md) | Outreach and applications remain deferred. The draft is unsent. |
+| [Project history](funding/project-history.md) | Dated public evidence of project activity and contributions. |
+| [Licensing brief](governance/licensing.md) | Earlier options for discussion. The [license](LICENSE) remains unchanged. |
+| [Software brief](software/README.md) | Proposal for general-purpose open-source accounting tools. No application is included here. |
+| [Organization profile](organization/README.md) | Proposed wording and a separate review process for publishing it. |
+
+## October 17, 2026 snapshot
+
+The team described how volunteers built in public and helped others learn to contribute. Its initial funding goal was to cover project expenses, mainly AI development tools. This table describes what the repository recorded at that time.
+
+| Question | October record |
+| --- | --- |
+| Funding and sponsorship | No commitments or fiscal sponsor recorded. The team deferred the SPI inquiry and application. No tax-deductible giving arrangement was confirmed. |
+| Bitcoin and AI costs | The team reported a Lightning node launch and prioritized preparing for bitcoin donations and reducing AI costs. Holding a treasury in bitcoin was an intention. |
+| Budget and expense policy | The estimate was unitemized. Neither the budget nor the expense policy had been approved. |
+| Financial reports | No report or reconciled balance was published. [Earlier test payments](funding/README.md#existing-donation-features) needed private reconciliation. |
+| Software | A general-purpose accounting application was proposed. |
 
 ## Status labels
 
@@ -60,24 +62,24 @@ We use these words consistently, so a reader can tell a plan from a fact.
 
 ## Which document wins
 
-If two documents disagree, the authoritative source is:
+Check the source for the question at hand when two documents disagree.
 
-- **Budget figures:** [finance/budget.md](finance/budget.md).
-- **Evidence of recorded decisions:** [governance/decisions.md](governance/decisions.md). Missing evidence means approval is not established here; it does not prove no outside agreement or obligation exists.
-- **Funding route status:** [funding/README.md](funding/README.md).
-- **SPI facts:** SPI's own pages. The [fit check](funding/spi/fit-check.md) records what they said and when.
-- **Funds held by a sponsor:** that sponsor's records.
-- **Public profile wording:** [organization/profile-README.md](organization/profile-README.md). The published copy lives in `OogaBoogaX/.github`.
+- The [budget](finance/budget.md) records the basis and limits of the October estimate.
+- The [decision log](governance/decisions.md) records approvals. Check for outside agreements and obligations if the records are incomplete.
+- The [funding history](funding/README.md) dates the options considered and links to the decisions behind them.
+- Check SPI's own pages for its terms. The [fit check](funding/spi/fit-check.md) records what they said and when.
+- Consult the sponsor's records for any funds it holds.
+- The [published organization profile](https://github.com/OogaBoogaX/.github/blob/rock/profile/README.md) lives in `OogaBoogaX/.github`. The [draft here](organization/profile-README.md) may differ.
 
 ## Repository map
 
-- `funding/`: funding plan and sponsor materials.
-- `finance/`: budget.
-- `governance/`: expense policy and decision log.
-- `templates/`: public report and blank private cost-worksheet templates.
-- `software/`: Proposed accounting software brief; no application code.
-- `organization/`: public profile source.
-- `reports/`: completed monthly reports. Not created yet; the first report creates it.
+- `funding/` holds dated funding research, sponsor materials and accounting history.
+- `finance/` holds the October estimate and proposed cost allocation methods.
+- `governance/` contains the expense policy, licensing brief and decision log.
+- `templates/` contains the public report and private cost worksheet templates.
+- `software/` contains the proposed accounting software brief.
+- `organization/` contains draft profile wording.
+- Create `reports/` when publishing the first monthly report.
 - `prompts/`: handoff instructions, not accounting records or standing authorization. **Proposed:** retain the sanitized B.C.A. review handoff here; have the team move the cave prompt to the application repository when authorized. Until then its local copy remains here. No cross-repository move was made.
 
 ## How we use this repository
@@ -89,6 +91,6 @@ If two documents disagree, the authoritative source is:
 
 ## License
 
-The [Ooga Booga License](LICENSE) remains in place. Its wording expresses our broad reuse intent. It is a custom license, not a standard one, and these records do not claim it is legally equivalent to the Unlicense or to any other license. The [Proposed licensing brief](governance/licensing.md) explains funder requirements and options. No license change has been adopted.
+The [Ooga Booga License](LICENSE) remains in place. Its wording expresses our broad reuse intent. It is a custom license, not a standard one, and these records do not claim it is legally equivalent to the Unlicense or to any other license. The [October licensing brief](governance/licensing.md) explains funder requirements and options. No license change has been adopted.
 
 [GitHub organization](https://github.com/OogaBoogaX) · [Homepage](https://oogabooga.rocks)
