@@ -6,6 +6,10 @@ Team Ooga Booga uses Banana Certified Accounting (B.C.A.) to document project co
 
 “Banana Certified” is our project name. We claim no professional accounting certification. These documents do not constitute audited financial statements.
 
+## Feed the Oogas
+
+Donations through **Feed the Oogas** support development across all of Team Ooga Booga’s open-source projects, including Ooga Booga Land. [What your sats can help cover](funding/feed-the-oogas.md) explains how shared costs work, what can appear publicly and how to read the banana display.
+
 ## Accounting review · December 30, 2026
 
 We're reviewing how to track funds and expenses separately for Ooga Booga Land and other community projects. Each financial update should name the project, identify who received the funds, cover a specific period and explain what has been reconciled.
