@@ -1,18 +1,23 @@
-# What Feed the Oogas supports
+# Feed the Oogas 🍌
 
-**December 31, 2026** · Sending sats through **Feed the Oogas** supports development across all of Team Ooga Booga’s open-source projects. That includes Ooga Booga Land, EntropyLab and the tools they share. You can play for free.
+**Our plan for new contributions · December 31, 2026**
+
+Community contributions help Team Ooga Booga build free and open-source software and teach others how to contribute.
+
+Donations support projects across the team, including Ooga Booga Land and EntropyLab. Contributions are held in bitcoin until needed for documented project expenses, such as hosting, infrastructure and shared development tools.
+
+Contributions are entirely voluntary. They confer no ownership, financial return or special privileges. We do not currently represent contributions as tax-deductible.
 
 ## Where can my sats go?
 
-Your sats can help cover costs such as server hosting and the AI credits contributors use to develop these projects. A shared expense can benefit several projects. Each project’s share should reflect its use.
+For example, several projects may share a server or use the same pool of AI credits. Each project’s share of the bill should reflect its use.
 
-Opening the donation window in Ooga Booga Land or Ooga Chat doesn’t earmark the payment for that app. This shared purpose leaves the split between projects open. Tips you send directly to a player and payments for radio song requests are separate.
+You can play for free. Opening the donation window in Ooga Booga Land or Ooga Chat doesn’t earmark the payment for that app. Tips you send directly to a player and payments for radio song requests are separate.
 
 ## Before you send bitcoin
 
-- Check who will receive the payment and what it supports. If you can’t tell, please wait. We’re still verifying the receiving arrangements.
+- Check who will receive the payment and what it supports. We’re still verifying the receiving arrangements for Lightning and on-chain payments.
 - Check your display name and message. They can appear publicly alongside the amount. Leave personal details out of the message.
-- Support is voluntary. It gives you no ownership or share of profits. We make no claim that it qualifies for a U.S. charitable deduction.
 
 ## How can I tell what was spent?
 
