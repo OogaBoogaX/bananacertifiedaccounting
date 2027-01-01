@@ -4,6 +4,10 @@
 
 Before publishing payment instructions for a project, confirm the recipient, purpose, restrictions and who controls settlement. Keep the wording shown to supporters with the dated records for that route. Separate test activity from settled funds and reconcile each recipient's records privately. If ownership is unclear, flag the amount for review and leave it out of funds available to spend.
 
+## Current project support
+
+The [Feed the Oogas guide](feed-the-oogas.md) explains the shared purpose of donations across Team Ooga Booga projects. Record who received each payment and any restrictions that applied at the time. When funds cover a shared bill, record each project's share using the [cost allocation guidance](../finance/budget.md#shared-and-mixed-use-costs).
+
 ## Ooga Booga Land display decisions
 
 On November 29, 2026 (UTC), [Ooga Booga Land issue #492](https://github.com/OogaBoogaX/oogaboogaland/issues/492) recorded three decisions for the banana pile.

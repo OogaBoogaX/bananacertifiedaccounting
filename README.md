@@ -6,11 +6,15 @@ Team Ooga Booga uses Banana Certified Accounting (B.C.A.) to document project co
 
 “Banana Certified” is our project name. We claim no professional accounting certification. These documents do not constitute audited financial statements.
 
+## Feed the Oogas
+
+Community contributions help Team Ooga Booga build free and open-source software and teach others how to contribute. [Our plan for new contributions](funding/feed-the-oogas.md) explains how the team intends to hold bitcoin for documented project expenses, what can appear publicly and how to read the banana display.
+
 ## Accounting review · December 30, 2026
 
 We're reviewing how to track funds and expenses separately for Ooga Booga Land and other community projects. Each financial update should name the project, identify who received the funds, cover a specific period and explain what has been reconciled.
 
-**Before paying**, check who will receive the payment and what it will support. If either is unclear, please wait. This repository provides no payment instructions or assurance of tax deductibility.
+**Before paying**, check who will receive the payment and what it will support. This repository provides no payment instructions. We do not currently represent contributions as tax-deductible.
 
 The [October funding plan](funding/README.md#priorities-recorded-october-17-2026) and [budget estimate](finance/budget.md) are historical. The [November banana pile decisions](funding/README.md#ooga-booga-land-display-decisions) explain how the game should count funds. Neither the display nor the payment feed establishes a reconciled balance here.
 
